@@ -1,3 +1,5 @@
 STUDENT NAME:HAFIZ
 CLASS:2DVMISK
 COURSE:BASIC GIT AND GITHUB
+
+git is used to track changes in project files
